@@ -60,14 +60,6 @@ Realizar pruebas con diferentes combinaciones de números para verificar el corr
 - HTML
 - CSS
 
-## Entregable
-
-Al finalizar la práctica, subir el ejercicio al repositorio de GitHub con el siguiente nombre:
-
-`logica-programacion-1`
-
-El repositorio deberá contener los archivos necesarios para ejecutar y visualizar correctamente el programa.
-
 ---
 
 **Objetivo de aprendizaje:** Fortalecer la lógica de programación mediante el uso de variables, operadores de comparación, operadores lógicos, estructuras condicionales y manipulación del DOM.
